@@ -272,10 +272,6 @@
       statusEl.className = 'form-status show' + (kind === 'error' ? ' error' : '');
     }
 
-    var submitBtn = form.querySelector('button[type="submit"]');
-    var FORM_ENDPOINT = form.getAttribute('data-endpoint') ||
-      'https://formsubmit.co/ajax/' + encodeURIComponent(EMAIL);
-
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       if (typeof form.reportValidity === 'function' && !form.reportValidity()) return;
@@ -284,51 +280,9 @@
         showStatus('error', 'Please fill in your name, email and message before sending.');
         return;
       }
-
-      var payload = {
-        name: nameField.value.trim(),
-        email: emailField.value.trim(),
-        company: companyField.value.trim(),
-        country: countryField.value.trim(),
-        oem: oemField.value.trim(),
-        quantity: qtyField.value.trim(),
-        message: messageField.value.trim(),
-        _subject: inquiry.subject,
-        _replyto: emailField.value.trim()
-      };
-
-      if (submitBtn) submitBtn.disabled = true;
-      showStatus('ok', 'Sending your inquiry…');
-
-      function handoff() {
-        showStatus('error', 'Online delivery is unavailable right now. Please use "Copy inquiry text" or email ' + EMAIL + ' directly.');
-        var mailto = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(inquiry.subject) + '&body=' + encodeURIComponent(inquiry.body);
-        window.location.href = mailto;
-      }
-
-      if (!window.fetch || !FORM_ENDPOINT) {
-        handoff();
-        if (submitBtn) submitBtn.disabled = false;
-        return;
-      }
-
-      var controller = (typeof AbortController === 'function') ? new AbortController() : null;
-      var timer = controller ? setTimeout(function () { controller.abort(); }, 12000) : null;
-      window.fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload),
-        signal: controller ? controller.signal : undefined
-      }).then(function (res) {
-        if (!res.ok) throw new Error('Delivery failed');
-        return res.json().catch(function () { return {}; });
-      }).then(function () {
-        form.reset();
-        showStatus('ok', 'Thank you — your inquiry has been sent. Our parts team will reply by email with price, availability and lead time.');
-      }).catch(handoff).finally(function () {
-        if (timer) clearTimeout(timer);
-        if (submitBtn) submitBtn.disabled = false;
-      });
+      var mailto = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(inquiry.subject) + '&body=' + encodeURIComponent(inquiry.body);
+      showStatus('ok', 'Opening your email app with the inquiry ready to send — or use "Copy inquiry text" below to email ' + EMAIL + ' directly.');
+      window.location.href = mailto;
     });
 
     if (copyBtn) {
