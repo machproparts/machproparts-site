@@ -312,10 +312,13 @@
         return;
       }
 
+      var controller = (typeof AbortController === 'function') ? new AbortController() : null;
+      var timer = controller ? setTimeout(function () { controller.abort(); }, 12000) : null;
       window.fetch(FORM_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload)
+        body: JSON.stringify(payload),
+        signal: controller ? controller.signal : undefined
       }).then(function (res) {
         if (!res.ok) throw new Error('Delivery failed');
         return res.json().catch(function () { return {}; });
@@ -323,6 +326,7 @@
         form.reset();
         showStatus('ok', 'Thank you — your inquiry has been sent. Our parts team will reply by email with price, availability and lead time.');
       }).catch(handoff).finally(function () {
+        if (timer) clearTimeout(timer);
         if (submitBtn) submitBtn.disabled = false;
       });
     });
