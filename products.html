@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Catalogue — Search by OEM Number | MachPro Parts</title>
+  <meta name="description" content="Search MachPro Parts Denso common rail injectors by model number. Browse 438 injector models for Komatsu, Isuzu, Toyota, Hino, Volvo, CAT, John Deere and more by equipment brand or OEM series.">
+  <meta name="theme-color" content="#171d22">
+  <link rel="canonical" href="https://machproparts.com/products.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23f97316'/%3E%3Cpath d='M9 29V11h5.2l5.8 8.8L25.8 11H31v18h-5v-9.6l-5.2 7.8h-.6L15 19.4V29H9z' fill='%230b1118'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+<style>
+/* v2 black & yellow header — matches homepage, isolated from catalogue styles */
+.v2-top{background:#101519;color:#c8d0d4;font-size:12px;padding:8px 0}
+.v2-top .container{display:flex;justify-content:space-between;gap:16px}
+.v2-navwrap{background:#fff;border-bottom:1px solid #e2e5e4;position:sticky;top:0;z-index:20}
+.v2-nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.v2-logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;color:#171d22;text-decoration:none}
+.v2-logo-mark{width:42px;height:42px;background:#f4b51b;color:#171d22;display:grid;place-items:center;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%);font-family:'Barlow Condensed',Impact,sans-serif;font-size:22px}
+.v2-logo-name{font-size:20px;line-height:1}
+.v2-logo small{display:block;font-size:9px;letter-spacing:2.2px;color:#68727a;font-weight:700;margin-top:-4px}
+.v2-navlinks{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#171d22}
+.v2-navlinks a{color:inherit;text-decoration:none}
+.v2-navlinks a:hover,.v2-navlinks a.active{color:#bd8500}
+.v2-btn{display:inline-flex;align-items:center;justify-content:center;background:#f4b51b;color:#171d22;padding:13px 20px;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;border:0;text-decoration:none;cursor:pointer;white-space:nowrap}
+.v2-btn:hover{background:#ffd35a}
+.v2-toggle{display:none;background:none;border:0;font-size:24px;color:#171d22}
+@media(max-width:820px){.v2-navlinks{display:none}.v2-navlinks.open{display:flex;flex-direction:column;position:absolute;top:82px;left:0;right:0;background:#fff;padding:16px 20px;border-bottom:1px solid #e2e5e4}.v2-toggle{display:block}}
+/* align catalogue accent with the yellow-and-black homepage */
+:root{--accent:#f4b51b;--accent-2:#ffd35a;--accent-dark:#bd8500;--accent-soft:#fff8e1}
+.page-hero::after{background:radial-gradient(circle, rgba(244,181,27,0.22) 0%, transparent 66%)}
+.btn-primary{color:#171d22}
+.btn-primary:hover{background:#ffd35a;box-shadow:0 12px 26px -12px rgba(244,181,27,0.75)}
+</style>
+</head>
+<body>
+
+<div class="v2-top"><div class="container"><span>ENGINEERING PARTS &bull; B2B SUPPLY SOLUTIONS</span><span>Serving buyers, distributors &amp; repair professionals worldwide</span></div></div>
+<div class="v2-navwrap"><div class="container v2-nav">
+<a class="v2-logo" href="index.html"><span class="v2-logo-mark">MP</span><span class="v2-logo-name">MACHPRO<small>PARTS &amp; COMPONENTS</small></span></a>
+<button class="v2-toggle" type="button" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav class="v2-navlinks" id="primaryNav" aria-label="Primary"><a href="index.html">Home</a><a href="products.html" class="active">Products</a><a href="testing.html">Testing</a><a href="about.html">About Us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+<a class="v2-btn" href="contact.html">Request a Quote &#8599;</a>
+</div></div>
+
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span><span>Products</span>
+      </nav>
+      <h1 id="pageTitle">Product catalogue</h1>
+      <p id="pageLead">Search by Denso model number, or narrow the list by equipment type, brand and OEM series. 438 diesel fuel injector models — one page per model. Only have a similar or superseded part number? Send it to us and we will match it.</p>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalog" aria-label="Product catalogue">
+    <div class="container">
+      <div class="catalog-layout">
+
+        <aside class="filters" id="filters" aria-label="Product filters">
+          <button class="filters-toggle" type="button" id="filtersToggle" aria-expanded="false" aria-controls="filtersBody">
+            <span>Filters<span id="filtersCount"></span></span>
+            <span class="chev" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="filters-body" id="filtersBody">
+            <div class="filter-head">
+              <h2>Refine results</h2>
+              <button class="filter-clear" type="button" id="filterClear" hidden>Clear all</button>
+            </div>
+            <div id="filterGroups"></div>
+          </div>
+        </aside>
+
+        <div class="catalog-main">
+          <form class="catalog-toolbar" id="catalogSearchForm" role="search" action="products.html" method="get">
+            <div class="catalog-search">
+              <span class="search-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+              </span>
+              <input type="search" name="q" id="catalogSearch" placeholder="Search OEM, application or series" autocomplete="off" aria-label="Search products by OEM number, application or series">
+            </div>
+            <label class="sr-only" for="sortSelect" hidden>Sort products</label>
+            <select class="sort-select" id="sortSelect" aria-label="Sort products">
+              <option value="relevance">Sort: Best match</option>
+              <option value="application-az">Application A–Z</option>
+              <option value="model-az">Model number A–Z</option>
+            </select>
+          </form>
+
+          <div class="active-filters" id="activeFilters" aria-label="Active filters"></div>
+          <p class="catalog-count" id="catalogCount" aria-live="polite">Loading products…</p>
+
+          <div class="catalog-results" id="results">
+            <!-- catalog-noscript:start -->
+            <noscript>
+              <div class="empty-state">
+                <h3>JavaScript is needed for search</h3>
+                <p>Please enable JavaScript to search and filter the catalogue, or browse all 438 models below. You can also email <a href="mailto:sales@machproparts.com">sales@machproparts.com</a> with the model number you need.</p>
+                <ul class="noscript-list">
+                  <li><a href="products/denso-injector-john-deere-095000-5230.html">095000-5230 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-5200.html">095000-5200 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-5190.html">095000-5190 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-5160.html">095000-5160 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-5150.html">095000-5150 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6070.html">095000-6070 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6640.html">095000-6640 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-2750.html">095000-2750 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-ford-095000-7060.html">095000-7060 — Denso Common Rail Injector for Ford</a></li>
+                  <li><a href="products/denso-injector-ford-095000-5800.html">095000-5800 — Denso Common Rail Injector for Ford</a></li>
+                  <li><a href="products/denso-injector-kubota-095000-7510.html">095000-7510 — Denso Common Rail Injector for Kubota</a></li>
+                  <li><a href="products/denso-injector-kubota-095000-9690.html">095000-9690 — Denso Common Rail Injector for Kubota</a></li>
+                  <li><a href="products/denso-injector-volvo-295050-1240.html">295050-1240 — Denso Common Rail Injector for Volvo</a></li>
+                  <li><a href="products/denso-injector-volvo-295050-1350.html">295050-1350 — Denso Common Rail Injector for Volvo</a></li>
+                  <li><a href="products/denso-injector-volvo-295050-0511.html">295050-0511 — Denso Common Rail Injector for Volvo</a></li>
+                  <li><a href="products/denso-injector-volvo-295050-1940.html">295050-1940 — Denso Common Rail Injector for Volvo</a></li>
+                  <li><a href="products/denso-injector-volvo-295050-0501.html">295050-0501 — Denso Common Rail Injector for Volvo</a></li>
+                  <li><a href="products/denso-injector-sdec-095000-0880.html">095000-0880 — Denso Common Rail Injector for SDEC</a></li>
+                  <li><a href="products/denso-injector-sdec-095000-6791.html">095000-6791 — Denso Common Rail Injector for SDEC</a></li>
+                  <li><a href="products/denso-injector-sdec-095000-5950.html">095000-5950 — Denso Common Rail Injector for SDEC</a></li>
+                  <li><a href="products/denso-injector-sdec-095000-9550.html">095000-9550 — Denso Common Rail Injector for SDEC</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-1211.html">095000-1211 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-0800.html">095000-0800 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-hino-095000-7172.html">095000-7172 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-5215.html">095000-5215 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-295050-1590.html">295050-1590 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-295050-1650.html">295050-1650 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-6980.html">095000-6980 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-6990.html">095000-6990 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8350.html">095000-8350 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8370.html">095000-8370 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8360.html">095000-8360 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8340.html">095000-8340 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-295050-1540.html">295050-1540 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-nissan-095000-6250.html">095000-6250 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-nissan-095000-6240.html">095000-6240 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-nissan-095000-5655.html">095000-5655 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6120.html">095000-6120 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6140.html">095000-6140 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6280.html">095000-6280 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-komatsu-095000-6290.html">095000-6290 — Denso Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-5516.html">095000-5516 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-6650.html">095000-6650 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-6300.html">095000-6300 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8633.html">095000-8633 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-095000-8793.html">095000-8793 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-295050-1560.html">295050-1560 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-isuzu-295050-1550.html">295050-1550 — Denso Common Rail Injector for Isuzu</a></li>
+                  <li><a href="products/denso-injector-nissan-095000-6632.html">095000-6632 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-9780.html">095000-9780 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-9770.html">095000-9770 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-9840.html">095000-9840 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-9740.html">095000-9740 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-9730.html">095000-9730 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-7700.html">095000-7700 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-6730.html">095000-6730 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-hyundai-095000-5550.html">095000-5550 — Denso Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/denso-injector-hyundai-095000-8310.html">095000-8310 — Denso Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/denso-injector-hyundai-095000-6030.html">095000-6030 — Denso Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-8920.html">095000-8920 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-8621.html">095000-8621 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-6860.html">095000-6860 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-5450.html">095000-5450 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-9720.html">095000-9720 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-295050-0260.html">295050-0260 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-hino-095000-6510.html">095000-6510 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-6520.html">095000-6520 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-6402.html">095000-6402 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-5320.html">095000-5320 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-5300.html">095000-5300 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-095000-9510.html">095000-9510 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-hino-295050-0760.html">295050-0760 — Denso Common Rail Injector for Hino</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-7380.html">095000-7380 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-6771.html">095000-6771 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-8650.html">095000-8650 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-8740.html">095000-8740 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-095000-8290.html">095000-8290 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-295050-0520.html">295050-0520 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-5600.html">095000-5600 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-095000-9560.html">095000-9560 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-mitsubishi-295050-0890.html">295050-0890 — Denso Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/denso-injector-holden-12640381.html">12640381 — Denso Common Rail Injector for Holden</a></li>
+                  <li><a href="products/denso-injector-holden-12644527.html">12644527 — Denso Common Rail Injector for Holden</a></li>
+                  <li><a href="products/denso-injector-nissan-295050-0300.html">295050-0300 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-nissan-295050-1050.html">295050-1050 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-nissan-295050-1060.html">295050-1060 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-nissan-295050-0901.html">295050-0901 — Denso Common Rail Injector for Nissan</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-0e080.html">23670-0E080 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-0e070.html">23670-0E070 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-0e060.html">23670-0E060 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-11040.html">23670-11040 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-11100.html">23670-11100 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-toyota-23670-11030.html">23670-11030 — Denso Common Rail Injector for Toyota</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-6321.html">095000-6321 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-6311.html">095000-6311 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-095000-8940.html">095000-8940 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-john-deere-295050-1380.html">295050-1380 — Denso Common Rail Injector for John Deere</a></li>
+                  <li><a href="products/denso-injector-cat-295050-0421.html">295050-0421 — Denso Common Rail Injector for CAT</a></li>
+                  <li><a href="products/denso-injector-cat-295050-0331.html">295050-0331 — Denso Common Rail Injector for CAT</a></li>
+                  <li><a href="products/denso-injector-cat-295050-0361.html">295050-0361 — Denso Common Rail Injector for CAT</a></li>
+                  <li><a href="products/denso-injector-cat-295050-0401.html">295050-0401 — Denso Common Rail Injector for CAT</a></li>
+                  <li><a href="products/denso-injector-cat-295050-2400.html">295050-2400 — Denso Common Rail Injector for CAT</a></li>
+                  <li><a href="products/denso-injector-cat-295050-0411.html">295050-0411 — Denso Common Rail Injector for CAT</a></li>
+<!-- extra-parts:start -->
+                  <li><a href="products/pn-03l130277c.html">03L130277C — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-0445010565.html">0445010565 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445020236.html">0445020236 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445025606.html">0445025606 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110202.html">0445110202 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110277.html">0445110277 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110340.html">0445110340 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110561.html">0445110561 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110566.html">0445110566 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110654.html">0445110654 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110682.html">0445110682 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110962.html">0445110962 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445115007.html">0445115007 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445116022.html">0445116022 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445116028.html">0445116028 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445116043.html">0445116043 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445117023.html">0445117023 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445117024.html">0445117024 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445117040.html">0445117040 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445118028.html">0445118028 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0950000184.html">095000-0184 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005226.html">095000-5226 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005392.html">095000-5392 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005420.html">095000-5420 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005480.html">095000-5480 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005972.html">095000-5972 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950005990.html">095000-5990 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006460.html">095000-6460 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006480.html">095000-6480 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006490.html">095000-6490 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006500.html">095000-6500 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006593.html">095000-6593 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006613.html">095000-6613 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006701.html">095000-6701 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950006880.html">095000-6880 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008011.html">095000-8011 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008100.html">095000-8100 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008110.html">095000-8110 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008730.html">095000-8730 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008871.html">095000-8871 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008890.html">095000-8890 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0950008910.html">095000-8910 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-1465a041.html">1465A041 — Diesel Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/pn-1465a323.html">1465A323 — Diesel Common Rail Injector for Mitsubishi</a></li>
+                  <li><a href="products/pn-236700r040.html">23670-0R040 — 23670 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2367030400.html">23670-30400 — 23670 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500120.html">295050-0120 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500152.html">295050-0152 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500321.html">295050-0321 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500490.html">295050-0490 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500590.html">295050-0590 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950500920.html">295050-0920 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950501520.html">295050-1520 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950501760.html">295050-1760 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2950502570.html">295050-2570 — 295050 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-338002a780.html">33800-2A780 — Diesel Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/pn-3380045000.html">33800-45000 — Diesel Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/pn-6211123600.html">6211-12-3600 — Diesel Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/pn-ejbr04501d.html">EJBR04501D — Diesel Common Rail Injector for DELPHI</a></li>
+                  <li><a href="products/pn-f00r0p2559.html">F00R0P2559 — Diesel Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110076.html">0445110076 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110126.html">0445110126 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110141.html">0445110141 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110143.html">0445110143 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110183.html">0445110183 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110187.html">0445110187 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110190.html">0445110190 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110193.html">0445110193 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110249.html">0445110249 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110254.html">0445110254 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110265.html">0445110265 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110273.html">0445110273 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110284.html">0445110284 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110300.html">0445110300 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110351.html">0445110351 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110375.html">0445110375 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110376.html">0445110376 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110418.html">0445110418 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110457.html">0445110457 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110463.html">0445110463 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110505.html">0445110505 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110520.html">0445110520 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110541.html">0445110541 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110558.html">0445110558 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110560.html">0445110560 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110616.html">0445110616 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110646.html">0445110646 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110661.html">0445110661 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110709.html">0445110709 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110808.html">0445110808 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110821.html">0445110821 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110860.html">0445110860 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110889.html">0445110889 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110891.html">0445110891 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445110927.html">0445110927 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445116034.html">0445116034 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445116035.html">0445116035 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445117043.html">0445117043 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120002.html">0445120002 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120008.html">0445120008 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120018.html">0445120018 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120027.html">0445120027 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120048.html">0445120048 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120050.html">0445120050 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120054.html">0445120054 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120057.html">0445120057 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120073.html">0445120073 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120123.html">0445120123 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120153.html">0445120153 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120161.html">0445120161 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120167.html">0445120167 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120178.html">0445120178 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120187.html">0445120187 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120231.html">0445120231 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120236.html">0445120236 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120249.html">0445120249 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120254.html">0445120254 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120255.html">0445120255 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120289.html">0445120289 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120290.html">0445120290 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120304.html">0445120304 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120327.html">0445120327 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120333.html">0445120333 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120369.html">0445120369 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120400.html">0445120400 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120459.html">0445120459 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120474.html">0445120474 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120492.html">0445120492 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120568.html">0445120568 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445120571.html">0445120571 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0445124042.html">0445124042 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-0448110284.html">0448110284 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-0950005321.html">095000-5321 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-150660.html">150660 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-150920.html">150920 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1516600.html">1516600 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-155321.html">155321 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-155800.html">155800 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-156593.html">156593 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-156980.html">156980 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-158630.html">158630 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-158730.html">158730 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-159690.html">159690 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-236700l050.html">23670-0L050 — 23670 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2367030190.html">23670-30190 — 23670 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-2367030300.html">23670-30300 — 23670 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-28599713.html">28599713 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-338004a700.html">33800-4A700 — Diesel Common Rail Injector for Hyundai</a></li>
+                  <li><a href="products/pn-6211123100.html">6211-12-3100 — Diesel Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/pn-6211123500.html">6211-12-3500 — Diesel Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/pn-6212123200.html">6212-12-3200 — Diesel Common Rail Injector for Komatsu</a></li>
+                  <li><a href="products/pn-0950006353.html">095000-6353 — 095000 Common Rail Injector for Denso</a></li>
+                  <li><a href="products/pn-0445120238.html">0445120238 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-3920202.html">3920202 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-0445120177.html">0445120177 — 0445 Common Rail Injector for Bosch</a></li>
+                  <li><a href="products/pn-155600.html">155600 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1556791.html">1556791 — Diesel Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367051031.html">23670-51031 — 23670 Common Rail Injector for Denso</a></li>
+<!-- quotation-parts:start -->
+                  <li><a href="products/pn-5228783.html">5228783 — Fuel Injector Assembly N50</a></li>
+                  <li><a href="products/pn-5228785.html">5228785 — Fuel Injector Assembly N55</a></li>
+                  <li><a href="products/pn-5226240.html">5226240 — Fuel Injector Assembly 5C55</a></li>
+                  <li><a href="products/pn-5229360.html">5229360 — Fuel Injector Assembly C60</a></li>
+                  <li><a href="products/pn-5226422.html">5226422 — Injector Plunger 6V53 5C55</a></li>
+                  <li><a href="products/pn-5229649.html">5229649 — Injector Repair Kit 6V53</a></li>
+                  <li><a href="products/pn-5226404.html">5226404 — Injector Nozzle 5C55</a></li>
+                  <li><a href="products/pn-5229167.html">5229167 — Injector O-Ring</a></li>
+                  <li><a href="products/pn-5228749.html">5228749 — Injector Plunger 6V53 N50</a></li>
+                  <li><a href="products/pn-5228668.html">5228668 — Injector Plunger 6V53 N55</a></li>
+                  <li><a href="products/pn-5229034.html">5229034 — Injector Nozzle N50</a></li>
+                  <li><a href="products/pn-5229532.html">5229532 — Injector Nozzle N55</a></li>
+                  <li><a href="products/pn-5743223.html">5743223 — Fuel Injector Assembly (Turbo)</a></li>
+                  <li><a href="products/pn-5743795.html">5743795 — Fuel Injector Assembly (Non-Turbo)</a></li>
+<!-- japan-parts:start -->
+                  <li><a href="products/pn-bk2q9k546ag.html">BK2Q-9K546-AG — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-me194299.html">ME194299 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-me355278.html">ME355278 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-qc000154.html">QC000154 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-5801540211.html">5801540211 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-23670e0080.html">23670-E0080 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-338004a710.html">33800-4A710 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8973060730.html">8-97306-073-0 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8973675521.html">8-97367-552-1 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8975185640.html">8-97518-564-0 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8976034152.html">8-97603-415-2 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8976097886.html">8-97609-788-6 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8980116045.html">8-98011-604-5 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-8982473540.html">8-98247-354-0 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-0k55113640.html">0K551-13-640 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-338004x450.html">33800-4X450 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1465a257.html">1465A257 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1465a331.html">1465A331 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1465a439.html">1465A439 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-166003xn0a.html">16600-3XN0A — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-166005x30a.html">16600-5X30A — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-16600eb70d.html">16600-EB70D — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367009360.html">23670-09360 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367009420.html">23670-09420 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367009430.html">23670-09430 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367009470.html">23670-09470 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1571065h00.html">15710-65H00 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2320921020.html">23209-21020 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2320921040.html">23209-21040 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-23250bz010.html">23250-BZ010 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2367009330.html">23670-09330 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2320909340.html">23209-09340 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2325021020.html">23250-21020 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2325021040.html">23250-21040 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-232090t010.html">23209-0T010 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-232500d030.html">23250-0D030 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-23250bz050.html">23250-BZ050 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-2325013030.html">23250-13030 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-1465a066.html">1465A066 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-16450rnaa01.html">16450-RNA-A01 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-353102b020.html">35310-2B020 — Diesel Fuel Injector</a></li>
+                  <li><a href="products/pn-d5bz9f593a.html">D5BZ-9F593-A — Diesel Fuel Injector</a></li>
+<!-- wiring-parts:start -->
+                  <li><a href="products/pn-1338468.html">133-8468 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1362108.html">136-2108 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1364056.html">136-4056 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1636787.html">163-6787 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1636810.html">163-6810 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1706828.html">170-6828 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1864605.html">186-4605 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1920211.html">192-0211 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1974279.html">197-4279 — Wiring Harness</a></li>
+                  <li><a href="products/pn-1982713.html">198-2713 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0621114.html">20Y-06-21114 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0622713.html">20Y-06-22713 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0623980.html">20Y-06-23980 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0625120.html">20Y-06-25120 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0642411.html">20Y-06-42411 — Wiring Harness</a></li>
+                  <li><a href="products/pn-20y0661210.html">20Y-06-61210 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610040.html">21Q6-10040 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610092.html">21Q6-10092 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610303.html">21Q6-10303 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610405.html">21Q6-10405 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610501.html">21Q6-10501 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610604.html">21Q6-10604 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q610704.html">21Q6-10704 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q618100.html">21Q6-18100 — Wiring Harness</a></li>
+                  <li><a href="products/pn-21q618200.html">21Q6-18200 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2296850.html">229-6850 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2331030.html">233-1030 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2331032.html">233-1032 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2331033.html">233-1033 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2358202.html">235-8202 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2370336.html">237-0336 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2381498.html">238-1498 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2381579.html">238-1579 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2418332.html">241-8332 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2468030.html">246-8030 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2468051.html">246-8051 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2510277.html">251-0277 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2510543.html">251-0543 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2510580.html">251-0580 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2547198.html">254-7198 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2594877.html">259-4877 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2595068.html">259-5068 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2595138.html">259-5138 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2595223.html">259-5223 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2613781.html">261-3781 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2647095.html">264-7095 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2678015.html">267-8015 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2687758.html">268-7758 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2698445.html">269-8445 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2756733.html">275-6733 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2756915.html">275-6915 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2757004.html">275-7004 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2831498.html">283-1498 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2832932.html">283-2932 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2899559.html">289-9559 — Wiring Harness</a></li>
+                  <li><a href="products/pn-2917589.html">291-7589 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3045163.html">304-5163 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068368.html">306-8368 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068610.html">306-8610 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068678.html">306-8678 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068718.html">306-8718 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068777.html">306-8777 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068781.html">306-8781 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3068797.html">306-8797 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3191406.html">319-1406 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3280381.html">328-0381 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3362812.html">336-2812 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3375767.html">337-5767 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3418378.html">341-8378 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3468101.html">346-8101 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3508253.html">350-8253 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3640247.html">364-0247 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3669325.html">366-9325 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3690155.html">369-0155 — Wiring Harness</a></li>
+                  <li><a href="products/pn-3886841.html">388-6841 — Wiring Harness</a></li>
+                  <li><a href="products/pn-4807190.html">480-7190 — Wiring Harness</a></li>
+                  <li><a href="products/pn-5158113.html">515-8113 — Wiring Harness</a></li>
+                  <li><a href="products/pn-5166915.html">516-6915 — Wiring Harness</a></li>
+                  <li><a href="products/pn-5356877.html">535-6877 — Wiring Harness</a></li>
+                  <li><a href="products/pn-5937277.html">593-7277 — Wiring Harness</a></li>
+                  <li><a href="products/pn-6754819440.html">6754-81-9440 — Wiring Harness</a></li>
+                </ul>
+              </div>
+            </noscript>
+            <!-- catalog-noscript:end -->
+          </div>
+
+          <div class="pagination" id="pagination" aria-label="Pagination"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="v2-logo" href="index.html" aria-label="MachPro Parts — home" style="color:#fff">
+          <span class="v2-logo-mark">MP</span>
+          <span class="v2-logo-name">MACHPRO<small style="color:#9aa5ab">PARTS &amp; COMPONENTS</small></span>
+        </a>
+        <p>Diesel fuel injection and engine parts for workshops, distributors and fleets — matched by OEM number, organised by equipment brand.</p>
+        <p class="footer-legal">MachPro Parts is a trading brand of Hubei Xinyucheng Technology Co., Ltd.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="products.html">Product catalogue</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Request a quote</a>
+      </div>
+      <div class="footer-col">
+        <h4>Catalogue</h4>
+        <a href="products.html">Denso injectors</a>
+        <a href="products.html?series=095000">095000 series</a>
+        <a href="products.html?series=295050">295050 series</a>
+        <a href="products.html?series=23670">23670 series</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a class="footer-mail" href="mailto:sales@machproparts.com">sales@machproparts.com</a>
+        <span>Hubei Xinyucheng Technology Co., Ltd.</span>
+        <span>Send OEM number, quantity and destination port for a quotation.</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-year>2026</span> Hubei Xinyucheng Technology Co., Ltd. All rights reserved.</p>
+      <p style="font-size:12px;margin:6px 0 0"><a href="privacy.html" style="text-decoration:underline">Privacy Policy</a></p>
+      <p class="disclaimer">Brand names, OEM numbers and trademarks shown are for reference and identification only and do not imply affiliation with the original manufacturers. Fitment, availability and pricing are confirmed at quotation stage.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="data/products-data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/catalog.js" defer></script>
+</body>
+</html>

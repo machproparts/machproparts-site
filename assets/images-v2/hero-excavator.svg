@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#242b31"/><stop offset="1" stop-color="#101519"/></linearGradient>
+ <linearGradient id="yellow" x2="0" y2="1"><stop stop-color="#ffd24a"/><stop offset="1" stop-color="#e49b00"/></linearGradient>
+</defs>
+<rect width="900" height="620" rx="28" fill="url(#bg)"/>
+<g opacity=".14" stroke="#d7dde0" stroke-width="1">
+ <path d="M0 100H900M0 200H900M0 300H900M0 400H900M0 500H900"/>
+ <path d="M100 0V620M200 0V620M300 0V620M400 0V620M500 0V620M600 0V620M700 0V620M800 0V620"/>
+</g>
+<circle cx="690" cy="170" r="120" fill="#f5b51b" opacity=".08"/>
+<!-- abstract excavator boom -->
+<path d="M200 240 L370 145 L540 205 L510 250 L365 205 L240 285Z" fill="url(#yellow)" stroke="#ffdb6e" stroke-width="8"/>
+<path d="M510 230 L680 280 L750 390 L700 420 L625 325 L490 290Z" fill="#d99a12" stroke="#f5c84f" stroke-width="8"/>
+<path d="M700 405 L790 445 L760 500 L670 470Z" fill="#f2b51b" stroke="#ffda67" stroke-width="8"/>
+<!-- cab and body -->
+<path d="M260 310 L440 310 L485 420 L230 420Z" fill="#f0b323" stroke="#ffd96b" stroke-width="8"/>
+<path d="M305 270 L420 270 L455 340 L290 340Z" fill="#20282e" stroke="#f7c64b" stroke-width="8"/>
+<path d="M325 285 L405 285 L430 326 L310 326Z" fill="#8ea1ad" opacity=".75"/>
+<rect x="185" y="415" width="390" height="92" rx="44" fill="#151b20" stroke="#f2b51b" stroke-width="10"/>
+<g fill="#39434a" stroke="#87939a" stroke-width="5">
+ <circle cx="255" cy="460" r="29"/><circle cx="335" cy="460" r="29"/><circle cx="415" cy="460" r="29"/><circle cx="495" cy="460" r="29"/>
+</g>
+<path d="M155 520H800" stroke="#f2b51b" stroke-width="5" opacity=".7"/>
+<text x="60" y="570" fill="#dce2e5" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">MACHINERY PARTS • GLOBAL SUPPLY</text>
+</svg>
