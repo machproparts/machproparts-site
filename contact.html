@@ -102,7 +102,11 @@
         <h2>Request a quotation</h2>
         <p>Fields marked * are required. Send the form and our parts team will reply by email with price, availability and lead time.</p>
 
-        <form id="inquiryForm" action="mailto:sales@machproparts.com" method="post" enctype="text/plain">
+        <form id="inquiryForm" action="https://formsubmit.co/sales@machproparts.com" method="POST">
+          <input type="hidden" name="_subject" value="Quotation request — MachPro Parts">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://machproparts.com/contact?sent=1">
           <div class="form-grid">
             <div class="field">
               <label for="inquiryName">Full name <span class="req">*</span></label>

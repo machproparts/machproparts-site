@@ -272,17 +272,24 @@
       statusEl.className = 'form-status show' + (kind === 'error' ? ' error' : '');
     }
 
+    if (params.get('sent') === '1') {
+      showStatus('ok', 'Thank you — your inquiry has been sent to ' + EMAIL + '. We will reply by email.');
+    }
+
     form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (typeof form.reportValidity === 'function' && !form.reportValidity()) return;
+      if (typeof form.reportValidity === 'function' && !form.reportValidity()) {
+        event.preventDefault();
+        return;
+      }
       var inquiry = buildInquiry();
       if (!inquiry.body.replace(/^[^:]+:\s*$/gm, '').trim()) {
+        event.preventDefault();
         showStatus('error', 'Please fill in your name, email and message before sending.');
         return;
       }
-      var mailto = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(inquiry.subject) + '&body=' + encodeURIComponent(inquiry.body);
-      showStatus('ok', 'Opening your email app with the inquiry ready to send — or use "Copy inquiry text" below to email ' + EMAIL + ' directly.');
-      window.location.href = mailto;
+      var subjectField = form.querySelector('input[name="_subject"]');
+      if (subjectField) subjectField.value = inquiry.subject;
+      showStatus('ok', 'Sending your inquiry to ' + EMAIL + '…');
     });
 
     if (copyBtn) {
