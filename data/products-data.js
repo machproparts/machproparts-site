@@ -2000,7 +2000,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950000184",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2017,7 +2017,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005226",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2034,7 +2034,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005392",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2051,7 +2051,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005420",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2068,7 +2068,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005480",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2085,7 +2085,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005972",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2102,7 +2102,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005990",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2119,7 +2119,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006460",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2136,7 +2136,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006480",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2153,7 +2153,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006490",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2170,7 +2170,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006500",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2187,7 +2187,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006593",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2204,7 +2204,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006613",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2221,7 +2221,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006701",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2238,7 +2238,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006880",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2255,7 +2255,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008011",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2272,7 +2272,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008100",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2289,7 +2289,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008110",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2306,7 +2306,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008730",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2323,7 +2323,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008871",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2340,7 +2340,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008890",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2357,7 +2357,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950008910",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -2404,7 +2404,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-236700r040",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -2421,7 +2421,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367030400",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -2438,7 +2438,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500120",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2455,7 +2455,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500152",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2472,7 +2472,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500321",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2489,7 +2489,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500490",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2506,7 +2506,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500590",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2523,7 +2523,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950500920",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2540,7 +2540,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950501520",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2557,7 +2557,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950501760",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -2574,7 +2574,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950502570",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -3892,7 +3892,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005321",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -4059,7 +4059,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-236700l050",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -4076,7 +4076,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367030190",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -4093,7 +4093,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367030300",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -4185,7 +4185,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006353",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -4281,7 +4281,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367051031",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8326,7 +8326,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0940000383",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [],
     "oem": "094000-0383",
     "image": "images/products/pn-0940000383.webp?v=20261230",
@@ -8341,7 +8341,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950000073",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8358,7 +8358,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950001090",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8375,7 +8375,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950001240",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8392,7 +8392,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950005130",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8409,7 +8409,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0950006363",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8426,7 +8426,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-09500073802367030240",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "095000"
     ],
@@ -8473,7 +8473,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-1341016420",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [],
     "oem": "134101-6420",
     "image": "images/products/pn-1341016420.webp?v=20261230",
@@ -8518,7 +8518,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-166000372r",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [],
     "oem": "166000372R",
     "image": "images/products/pn-166000372r.webp?v=20261230",
@@ -8638,7 +8638,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367009380",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8655,7 +8655,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-236700l020",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8672,7 +8672,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367030030",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8689,7 +8689,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367030220",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8706,7 +8706,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367039475",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8723,7 +8723,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2367059045",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "23670"
     ],
@@ -8815,7 +8815,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950501020",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -8832,7 +8832,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2950501401",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "295050"
     ],
@@ -8864,7 +8864,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-338002u000",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "33800"
     ],
@@ -8881,7 +8881,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-3380027800",
     "name": "Common Rail Fuel Injector",
     "category": "Diesel Fuel Injector",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "33800"
     ],
@@ -9266,7 +9266,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-0940000570",
     "name": "Common Rail Fuel Pump",
     "category": "Fuel Pump",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "094000"
     ],
@@ -9313,7 +9313,7 @@ window.MACHPRO_PRODUCTS = [
     "id": "pn-2940002910",
     "name": "Common Rail Fuel Pump",
     "category": "Fuel Pump",
-    "application": "Other",
+    "application": "Denso",
     "series": [
       "294000"
     ],

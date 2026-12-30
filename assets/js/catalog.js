@@ -215,7 +215,7 @@
 
   function badgeLabel(p) {
     var a = p.application;
-    if (a && a !== 'Other') return 'Fits ' + a;
+    if (a && a !== 'Other' && a !== 'Denso') return 'Fits ' + a;
     return p.category || 'Fuel injector';
   }
 
