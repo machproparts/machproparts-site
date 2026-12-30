@@ -55,7 +55,7 @@
     var cat = state.cats.length === 1 ? state.cats[0] : null;
     if (cat === 'Wiring Harness') {
       el.pageTitle.textContent = 'Wiring & Harnesses';
-      el.pageLead.textContent = 'Engine and equipment wiring harnesses matched by the OEM number stamped on your part — 81 Komatsu models, one page per part number.';
+      el.pageLead.textContent = 'Engine and equipment wiring harnesses matched by the OEM number stamped on your part — Komatsu models, one page per part number.';
     } else {
       el.pageTitle.textContent = 'Product catalogue';
       el.pageLead.textContent = CATALOG_LEAD;
