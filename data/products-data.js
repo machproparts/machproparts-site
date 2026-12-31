@@ -8086,7 +8086,7 @@ window.MACHPRO_PRODUCTS = [
     "image_width": 800,
     "image_height": 800,
     "photo": true,
-    "cross_reference": "VOE 20798683, VOE 20798114, 04290987, 0986435549"
+    "cross_reference": "VOE 20798683, 04290987, 0986435549"
   },
   {
     "id": "pn-0445120108",
@@ -9596,5 +9596,25 @@ window.MACHPRO_PRODUCTS = [
     "fitment": "Volvo EC210D excavator",
     "fitment_confidence": "high",
     "stock": "In stock"
+  },
+  {
+    "id": "pn-0445120066",
+    "name": "0445 Common Rail Injector for Bosch",
+    "category": "Diesel Fuel Injector",
+    "application": "Bosch",
+    "series": [
+      "0445"
+    ],
+    "oem": "0445120066",
+    "image": "images/products/pn-0445120066.webp",
+    "source_page": 0,
+    "entry": "pn-0445120066",
+    "equipment": "Other",
+    "image_width": 800,
+    "image_height": 800,
+    "photo": true,
+    "cross_reference": "VOE 20798114, 04290986, 0986435548, 04289311",
+    "fitment": "Volvo EC200D/EC210D/EC240B/EC240C/EC250D/EC290B/EC290C/EC300D (D5E/D6D/D7D/D7E); Deutz D6D — confirm by stamped number",
+    "fitment_confidence": "medium"
   }
 ];
