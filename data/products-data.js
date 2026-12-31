@@ -20,7 +20,8 @@ window.MACHPRO_PRODUCTS = [
     "entry": "denso-injector-john-deere-095000-5230",
     "equipment": "Agriculture",
     "image_width": 800,
-    "image_height": 800
+    "image_height": 800,
+    "cross_reference": "RE518727, RE524360, SE501935"
   },
   {
     "id": "denso-injector-john-deere-095000-5200",
@@ -2011,7 +2012,8 @@ window.MACHPRO_PRODUCTS = [
     "equipment": "Other",
     "image_width": 800,
     "image_height": 800,
-    "photo": true
+    "photo": true,
+    "cross_reference": "16650-Z6005"
   },
   {
     "id": "pn-0950005226",
