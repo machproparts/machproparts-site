@@ -9,7 +9,7 @@ MachPro Parts supplies diesel common rail injectors, fuel pumps and machinery sp
 - Catalogue: OEM model numbers, one dedicated page per part number
 - References covered: Bosch and other diesel fuel system part numbers
 - Equipment applications: Komatsu, Isuzu, Toyota, Hino, Volvo, CAT, John Deere, Mitsubishi, Ford, Cummins, Detroit Diesel and more
-- Product categories: Common Rail Injectors, Fuel Pumps (CP4.1, CP5.2, PT, P7100, VE), Wiring Harnesses
+- Product categories: Common Rail Injectors, Fuel Pumps (CP4.1, CP5.2, PT, P7100, VE), Wiring Harnesses, Sensors (pressure/boost, temperature, oil level and position sensors for Volvo CE equipment)
 
 ## Key pages
 

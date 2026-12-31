@@ -225,7 +225,7 @@
     var exact = match.score === 3;
     var badge = exact ? '<span class="card-oem-count exact">Exact OEM match</span>' : '';
     var mediaClass = p.photo ? ' media-photo' : '';
-    var seriesText = p.series && p.series.length ? esc(p.series[0]) + ' series' : (p.category === 'Wiring Harness' ? 'Wiring harness' : 'Fuel injector');
+    var seriesText = p.series && p.series.length ? esc(p.series[0]) + ' series' : (p.category === 'Wiring Harness' ? 'Wiring harness' : (p.category === 'Sensor' ? 'Sensor' : 'Fuel injector'));
     return '' +
       '<a class="product-card" href="products/' + esc(p.id) + '.html">' +
         '<div class="card-media' + mediaClass + '">' +
