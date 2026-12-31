@@ -7787,7 +7787,7 @@ window.MACHPRO_PRODUCTS = [
       "0445"
     ],
     "oem": "0445110310",
-    "image": "images/products/pn-0445110310.webp?v=20261230",
+    "image": "images/products/pn-0445110310.webp?v=20261231",
     "source_page": 0,
     "entry": "pn-0445110310",
     "equipment": "Other",
