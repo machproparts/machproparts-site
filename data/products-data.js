@@ -7780,13 +7780,14 @@ window.MACHPRO_PRODUCTS = [
   },
   {
     "id": "pn-0445110310",
-    "name": "0445 Common Rail Injector for Bosch",
+    "name": "Common Rail Fuel Injector for OM646 Engine",
     "category": "Diesel Fuel Injector",
     "application": "Bosch",
     "series": [
       "0445"
     ],
     "oem": "0445110310",
+    "cross_reference": "0 445 110 310",
     "image": "images/products/pn-0445110310.webp?v=20261231b",
     "source_page": 0,
     "entry": "pn-0445110310",
