@@ -8085,7 +8085,8 @@ window.MACHPRO_PRODUCTS = [
     "equipment": "Other",
     "image_width": 800,
     "image_height": 800,
-    "photo": true
+    "photo": true,
+    "cross_reference": "VOE 20798683, VOE 20798114, 04290987, 0986435549"
   },
   {
     "id": "pn-0445120108",
@@ -9502,7 +9503,8 @@ window.MACHPRO_PRODUCTS = [
     "image_height": 800,
     "fitment": "Volvo EC210D excavator; Volvo construction equipment",
     "fitment_confidence": "high",
-    "cross_reference": "22320906, 853725, 3968437, 0281002743"
+    "cross_reference": "22320906, 853725, 3968437, 0281002743",
+    "stock": "In stock"
   },
   {
     "id": "pn-21291011",
@@ -9520,7 +9522,8 @@ window.MACHPRO_PRODUCTS = [
     "image_height": 800,
     "fitment": "Volvo EC210D excavator",
     "fitment_confidence": "high",
-    "cross_reference": "04215774ED"
+    "cross_reference": "04215774ED",
+    "stock": "In stock"
   },
   {
     "id": "pn-21531072",
@@ -9537,7 +9540,8 @@ window.MACHPRO_PRODUCTS = [
     "image_width": 800,
     "image_height": 800,
     "fitment": "Volvo EC210D excavator",
-    "fitment_confidence": "high"
+    "fitment_confidence": "high",
+    "stock": "In stock"
   },
   {
     "id": "pn-22383382",
@@ -9554,7 +9558,8 @@ window.MACHPRO_PRODUCTS = [
     "image_width": 800,
     "image_height": 800,
     "fitment": "Volvo D4 / D5E engine; EC200D, EC210D excavators",
-    "fitment_confidence": "high"
+    "fitment_confidence": "high",
+    "stock": "In stock"
   },
   {
     "id": "pn-22435058",
@@ -9571,7 +9576,8 @@ window.MACHPRO_PRODUCTS = [
     "image_width": 800,
     "image_height": 800,
     "fitment": "Volvo EC210D, EC200D excavators",
-    "fitment_confidence": "high"
+    "fitment_confidence": "high",
+    "stock": "In stock"
   },
   {
     "id": "pn-22899626",
@@ -9588,6 +9594,7 @@ window.MACHPRO_PRODUCTS = [
     "image_width": 800,
     "image_height": 800,
     "fitment": "Volvo EC210D excavator",
-    "fitment_confidence": "high"
+    "fitment_confidence": "high",
+    "stock": "In stock"
   }
 ];
