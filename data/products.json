@@ -9454,5 +9454,27 @@
     "image_width": 800,
     "image_height": 800,
     "photo": true
+  },
+  {
+    "id": "pn-22068223",
+    "name": "Injector Wiring Harness for Volvo D5E",
+    "category": "Wiring Harness",
+    "application": "Volvo",
+    "series": [],
+    "oem": "VOE 22068223",
+    "image": "images/products/pn-22068223.webp",
+    "source_page": 0,
+    "entry": "pn-22068223",
+    "equipment": "Construction",
+    "photo": true,
+    "image_width": 800,
+    "image_height": 800,
+    "fitment": "Volvo D5E engine; Volvo EC200D and EC210DL excavators — confirm fitment by the OEM number stamped on your harness",
+    "brand_models": "EC200D, EC210DL",
+    "fitment_confidence": "high",
+    "condition": "New",
+    "stock": "In stock",
+    "weight": "1.5 kg",
+    "origin": "China"
   }
 ]
