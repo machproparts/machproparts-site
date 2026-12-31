@@ -9616,5 +9616,23 @@ window.MACHPRO_PRODUCTS = [
     "cross_reference": "VOE 20798114, 04290986, 0986435548, 04289311",
     "fitment": "Volvo EC200D/EC210D/EC240B/EC240C/EC250D/EC290B/EC290C/EC300D (D5E/D6D/D7D/D7E); Deutz D6D — confirm by stamped number",
     "fitment_confidence": "medium"
+  },
+  {
+    "id": "pn-0281007017",
+    "name": "Fuel Rail High Pressure Sensor for Alfa Romeo Fiat Jeep Opel",
+    "category": "Sensor",
+    "application": "Bosch",
+    "series": [],
+    "oem": "0281007017",
+    "image": "images/products/pn-0281007017.webp",
+    "source_page": 0,
+    "entry": "pn-0281007017",
+    "equipment": "Commercial vehicle",
+    "photo": true,
+    "image_width": 800,
+    "image_height": 800,
+    "fitment": "Alfa Romeo Giulietta/MiTo; Fiat Ducato/Doblo/Toro; Jeep Renegade/Compass; Opel Combo; Lancia Delta diesel models — confirm by the stamped number",
+    "fitment_confidence": "high",
+    "cross_reference": "0281006752, 55269777, 55280822"
   }
 ];
